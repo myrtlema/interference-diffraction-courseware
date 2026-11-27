@@ -1,0 +1,582 @@
+{
+ "_說明": "串接設定（本整合產生，依 MAP.md）：每節依 02 時間軸的段落放哪些正文、題目、素材、核心題、提示階梯。改單元時改這裡。gate 表示該素材在指定題目交出完整作答前不顯示。",
+ "lessons": {
+  "1": [
+   {
+    "seg": 0,
+    "blocks": [
+     {
+      "t": "asset",
+      "id": "IMG-1-3"
+     },
+     {
+      "t": "q",
+      "id": "L1-Q1"
+     },
+     {
+      "t": "asset",
+      "id": "SIM-1",
+      "gate": "L1-Q1"
+     },
+     {
+      "t": "anim",
+      "id": "MS-2",
+      "gate": "L1-Q1"
+     },
+     {
+      "t": "q",
+      "id": "L1-Q2"
+     },
+     {
+      "t": "asset",
+      "id": "IMG-1-2",
+      "gate": "L1-Q1"
+     },
+     {
+      "t": "text",
+      "node": "01",
+      "paras": [
+       0,
+       1
+      ]
+     },
+     {
+      "t": "q",
+      "id": "L1-Q3"
+     },
+     {
+      "t": "core",
+      "id": "C1"
+     },
+     {
+      "t": "ladder",
+      "id": "D1"
+     }
+    ]
+   },
+   {
+    "seg": 1,
+    "blocks": [
+     {
+      "t": "asset",
+      "id": "IMG-1-4"
+     },
+     {
+      "t": "q",
+      "id": "L1-Q4"
+     },
+     {
+      "t": "asset",
+      "id": "SIM-2",
+      "gate": "L1-Q4"
+     },
+     {
+      "t": "q",
+      "id": "L1-Q5"
+     },
+     {
+      "t": "q",
+      "id": "L1-Q6"
+     },
+     {
+      "t": "text",
+      "node": "01",
+      "paras": [
+       2,
+       3
+      ]
+     },
+     {
+      "t": "core",
+      "id": "C2"
+     },
+     {
+      "t": "ladder",
+      "id": "D2"
+     }
+    ]
+   },
+   {
+    "seg": 2,
+    "blocks": [
+     {
+      "t": "cond",
+      "node": "01"
+     },
+     {
+      "t": "q",
+      "id": "L1-Q7"
+     },
+     {
+      "t": "q",
+      "id": "L1-Q8"
+     }
+    ]
+   }
+  ],
+  "2": [
+   {
+    "seg": 0,
+    "blocks": [
+     {
+      "t": "revise",
+      "id": "L1-Q7"
+     }
+    ]
+   },
+   {
+    "seg": 1,
+    "blocks": [
+     {
+      "t": "asset",
+      "id": "IMG-2-2"
+     },
+     {
+      "t": "asset",
+      "id": "IMG-2-3"
+     },
+     {
+      "t": "asset",
+      "id": "IMG-2-8"
+     },
+     {
+      "t": "asset",
+      "id": "IMG-2-10"
+     },
+     {
+      "t": "q",
+      "id": "L2-Q1"
+     }
+    ]
+   },
+   {
+    "seg": 2,
+    "blocks": [
+     {
+      "t": "asset",
+      "id": "IMG-2-4",
+      "gate": "L2-Q1"
+     },
+     {
+      "t": "text",
+      "node": "02",
+      "paras": [
+       0
+      ]
+     },
+     {
+      "t": "asset",
+      "id": "SIM-3",
+      "gate": "L2-Q1"
+     },
+     {
+      "t": "q",
+      "id": "L2-Q2"
+     },
+     {
+      "t": "q",
+      "id": "L2-Q3"
+     },
+     {
+      "t": "core",
+      "id": "C3"
+     },
+     {
+      "t": "ladder",
+      "id": "D4"
+     }
+    ]
+   },
+   {
+    "seg": 3,
+    "blocks": [
+     {
+      "t": "asset",
+      "id": "IMG-2-1"
+     },
+     {
+      "t": "text",
+      "node": "02",
+      "paras": [
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "t": "asset",
+      "id": "IMG-2-6",
+      "gate": "L2-Q1"
+     },
+     {
+      "t": "q",
+      "id": "L2-Q4"
+     },
+     {
+      "t": "core",
+      "id": "C4"
+     },
+     {
+      "t": "ladder",
+      "id": "D3"
+     }
+    ]
+   },
+   {
+    "seg": 4,
+    "blocks": [
+     {
+      "t": "cond",
+      "node": "02"
+     },
+     {
+      "t": "q",
+      "id": "L2-Q5"
+     },
+     {
+      "t": "q",
+      "id": "L2-Q6"
+     }
+    ]
+   }
+  ],
+  "3": [
+   {
+    "seg": 0,
+    "blocks": [
+     {
+      "t": "revise",
+      "id": "L2-Q6"
+     }
+    ]
+   },
+   {
+    "seg": 1,
+    "blocks": [
+     {
+      "t": "asset",
+      "id": "IMG-3-8"
+     },
+     {
+      "t": "asset",
+      "id": "IMG-3-6"
+     },
+     {
+      "t": "asset",
+      "id": "IMG-3-1"
+     },
+     {
+      "t": "compare",
+      "ids": [
+       "IMG-2-4",
+       "IMG-3-9"
+      ],
+      "title": "兩張屏幕實拍並排"
+     },
+     {
+      "t": "asset",
+      "id": "IMG-3-3"
+     },
+     {
+      "t": "asset",
+      "id": "IMG-3-19"
+     },
+     {
+      "t": "text",
+      "node": "03",
+      "paras": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "t": "cond",
+      "node": "03"
+     },
+     {
+      "t": "q",
+      "id": "L3-Q1"
+     },
+     {
+      "t": "q",
+      "id": "L3-Q2"
+     },
+     {
+      "t": "core",
+      "id": "C5"
+     },
+     {
+      "t": "ladder",
+      "id": "D5"
+     }
+    ]
+   },
+   {
+    "seg": 2,
+    "blocks": [
+     {
+      "t": "asset",
+      "id": "IMG-3-18"
+     },
+     {
+      "t": "asset",
+      "id": "IMG-3-14"
+     },
+     {
+      "t": "asset",
+      "id": "IMG-3-16"
+     },
+     {
+      "t": "asset",
+      "id": "SIM-4"
+     },
+     {
+      "t": "text",
+      "node": "04",
+      "paras": [
+       0,
+       1,
+       2
+      ]
+     },
+     {
+      "t": "asset",
+      "id": "IMG-3-5"
+     },
+     {
+      "t": "asset",
+      "id": "IMG-3-12"
+     },
+     {
+      "t": "q",
+      "id": "L3-Q3"
+     },
+     {
+      "t": "asset",
+      "id": "IMG-3-4"
+     },
+     {
+      "t": "q",
+      "id": "L3-Q4"
+     },
+     {
+      "t": "core",
+      "id": "C6"
+     }
+    ]
+   },
+   {
+    "seg": 3,
+    "blocks": [
+     {
+      "t": "compare",
+      "ids": [
+       "IMG-2-4",
+       "IMG-3-9"
+      ],
+      "title": "回看兩張屏幕實拍"
+     },
+     {
+      "t": "text",
+      "node": "04",
+      "paras": [
+       3
+      ]
+     },
+     {
+      "t": "cond",
+      "node": "04"
+     },
+     {
+      "t": "q",
+      "id": "L3-Q5-1"
+     },
+     {
+      "t": "core",
+      "id": "C7"
+     }
+    ]
+   },
+   {
+    "seg": 4,
+    "blocks": [
+     {
+      "t": "q",
+      "id": "L3-Q5-2"
+     },
+     {
+      "t": "gallery",
+      "ids": [
+       "IMG-3-10",
+       "IMG-3-13",
+       "IMG-3-11"
+      ],
+      "title": "延伸觀察：結構色與望遠鏡繞射"
+     }
+    ]
+   }
+  ]
+ },
+ "asset_render": {
+  "_說明": "07A 素材在網站上的呈現方式。photo＝本機照片；comp＝本整合依 07A 用途與 07B 規格重製的 Canvas/SVG（原檔未附，衝突 C4）；web=false＝紙本用，網站不顯示。",
+  "IMG-0-1": {
+   "web": false,
+   "note": "紙本封面，網站不使用。"
+  },
+  "IMG-0-2": {
+   "comp": "cover",
+   "note": "原主視覺未附；網站首頁以條紋帶重製。",
+   "placed": "index.html 首頁條紋帶"
+  },
+  "IMG-1-1": {
+   "comp": "water",
+   "note": "原為 3D 關鍵畫面；本整合重製為 2D 俯視模擬。",
+   "same": "SIM-2"
+  },
+  "IMG-1-2": {
+   "comp": "ms1",
+   "note": "依 07B 圖片腳本重製。"
+  },
+  "IMG-1-3": {
+   "comp": "rope-start",
+   "note": "原題圖未附；由繩波模擬起始畫面重製。"
+  },
+  "IMG-1-4": {
+   "comp": "water-ab",
+   "note": "原題圖未附；本整合重製。"
+  },
+  "IMG-2-1": {
+   "comp": "huygens",
+   "note": "原示意圖未附；本整合重製。"
+  },
+  "IMG-2-5": {
+   "comp": "huygens",
+   "same": "IMG-2-1",
+   "note": "紙本定格版，網站與 IMG-2-1 共用。"
+  },
+  "IMG-2-2": {
+   "photo": "assets/photos/IMG-2-2.jpg"
+  },
+  "IMG-2-3": {
+   "photo": "assets/photos/IMG-2-3.jpg"
+  },
+  "IMG-2-4": {
+   "photo": "assets/photos/IMG-2-4.jpg"
+  },
+  "IMG-2-6": {
+   "comp": "slit-bd",
+   "note": "原 BD 模型圖未附；以可操作的次波模型（M02）重製。"
+  },
+  "IMG-2-7": {
+   "comp": "setup-double",
+   "same": "IMG-2-8",
+   "note": "紙本輸出版，網站與 IMG-2-8 共用。"
+  },
+  "IMG-2-8": {
+   "comp": "setup-double",
+   "note": "原 SVG 未附；本整合重製。08 的 T01 依建議對應此圖。"
+  },
+  "IMG-2-9": {
+   "comp": "slit-bd",
+   "same": "IMG-2-6",
+   "note": "模型題圖，網站與 IMG-2-6 共用同一模型。"
+  },
+  "IMG-2-10": {
+   "comp": "setup-predict",
+   "note": "原題圖未附；本整合重製，屏幕留白不揭示結果。"
+  },
+  "IMG-3-1": {
+   "comp": "setup-single",
+   "note": "原 SVG 未附；本整合重製。"
+  },
+  "IMG-3-17": {
+   "comp": "setup-single",
+   "same": "IMG-3-1",
+   "note": "紙本輸出版，網站與 IMG-3-1 共用。"
+  },
+  "IMG-3-2": {
+   "photo": "assets/photos/IMG-3-9.jpg",
+   "same": "IMG-3-9",
+   "note": "文件用衍生版本；網站直接用原照片 IMG-3-9。"
+  },
+  "IMG-3-3": {
+   "comp": "single-pattern",
+   "note": "原理想圖樣未附；本整合重製，可調縫寬。"
+  },
+  "IMG-3-4": {
+   "gallery": [
+    "IMG-3-7",
+    "IMG-3-14",
+    "IMG-3-15",
+    "IMG-3-5"
+   ],
+   "note": "原組圖未附；以清單內各照片組成。"
+  },
+  "IMG-3-5": {
+   "photo": "assets/photos/IMG-3-5.jpg"
+  },
+  "IMG-3-6": {
+   "photo": "assets/photos/IMG-2-3.jpg",
+   "same": "IMG-2-3",
+   "note": "與第2節同一張照片（衝突 C14）。"
+  },
+  "IMG-3-7": {
+   "photo": "assets/photos/IMG-3-7.jpg"
+  },
+  "IMG-3-8": {
+   "photo": "assets/photos/IMG-3-8.jpg"
+  },
+  "IMG-3-9": {
+   "photo": "assets/photos/IMG-3-9.jpg"
+  },
+  "IMG-3-10": {
+   "photo": "assets/photos/IMG-3-10.jpg"
+  },
+  "IMG-3-11": {
+   "photo": "assets/photos/IMG-3-11.jpg"
+  },
+  "IMG-3-12": {
+   "photo": "assets/photos/IMG-3-12.jpg"
+  },
+  "IMG-3-13": {
+   "photo": "assets/photos/IMG-3-13.jpg"
+  },
+  "IMG-3-14": {
+   "photo": "assets/photos/IMG-3-14.jpg"
+  },
+  "IMG-3-15": {
+   "photo": "assets/photos/IMG-3-15.jpg"
+  },
+  "IMG-3-16": {
+   "photo": "assets/photos/IMG-3-16.jpg"
+  },
+  "IMG-3-18": {
+   "photo": "assets/photos/IMG-3-15.jpg",
+   "comp": "film",
+   "note": "實拍取自 IMG-3-15；剖面由本整合重製。",
+   "photo_from": "IMG-3-15"
+  },
+  "IMG-3-19": {
+   "comp": "sources",
+   "note": "原比較圖未附；本整合重製。"
+  },
+  "SIM-1": {
+   "comp": "rope",
+   "note": "原 HTML 未附；依 07B 模擬需求腳本（MS-3）重製，離線可用。"
+  },
+  "SIM-2": {
+   "comp": "water",
+   "note": "原 WebGL 模擬未附；重製為 2D 俯視，可點選位置看一週期起伏。法拉第波延伸未重製。"
+  },
+  "SIM-3": {
+   "comp": "slit-screen",
+   "note": "原 HTML 未附；重製為可調波長、縫距、屏距的屏幕亮度模型。白光切換未重製。"
+  },
+  "SIM-4": {
+   "comp": "film",
+   "note": "原 HTML 未附；重製為兩路反射光剖面，可調膜厚看相位關係（延伸）。"
+  }
+ }
+}

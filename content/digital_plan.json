@@ -1,0 +1,63 @@
+{
+  "_說明": "08 數位教材整合規劃表：互動流程、AI 介入、紀錄匯出、驗收情境。原表只示範第2節 ACT01（Q4）；網站會把同一套流程套到其他題目（見 PLAN.md）。",
+  "scope": {
+    "activity": { "text": "干涉與繞射／雙狹縫亮暗紋", "src": "08:一.單元／活動" },
+    "designer": { "text": "江長屹／115.09.04", "src": "08:一.設計者／日期" },
+    "level": { "text": "高中物理／高一", "src": "08:一.領域／年段" },
+    "version": { "text": "填寫示例 v1.0", "src": "08:一.文件版本" },
+    "product": { "text": "學生網頁（單一活動）", "src": "08:一.製作成品" },
+    "environment": { "text": "筆電／平板瀏覽器；正文與模型可離線，AI需連網。", "src": "08:一.使用環境" },
+    "need": { "text": "沿用正文與素材；新增Q4作答、教材內AI追問、修訂與匯出。本表為待開發需求示例，AI功能尚未完成。", "src": "08:一.本次需求" },
+    "header_note": { "text": "只示範第2節Q4，採教材內AI對話，供製作前確認。", "src": "08:頁首" }
+  },
+  "flow": {
+    "id": "ACT01", "name": "解釋雙狹縫亮暗紋", "questions_raw": "第2節學習單Ｑ1~Q4", "questions_header": "第2節學習單Q4", "conflict": "C5", "src": "08:三",
+    "entry": { "text": "先完成Q1至Q3及惠更斯原理閱讀，再進入解釋階段。", "src": "08:三.進入條件" },
+    "steps": [
+      { "step": 1, "content": "正文＋紅光實拍Ｑ1", "action": "閱讀、放大照片", "response": "關閉照片回原頁；可進入模型比較。", "record": "學生回答紀錄" },
+      { "step": 2, "content": "次波模型Q2 Q3 亮處B、暗處D", "action": "播放、暫停、重置、選B／D", "response": "顯示所選位置；允許反覆比較。標明模型不是實拍。", "record": "學生回答紀錄與動畫操作紀錄" },
+      { "step": 3, "content": "Q4 與一句解釋", "action": "完成選項與句答", "response": "存初稿；各欄非空白才可問AI。不以答案正確與否鎖住下一步。", "record": "學生回答紀錄" },
+      { "step": 4, "content": "AI追問區", "action": "自選「請AI追問」或略過", "response": "依第四部分送入資料與追問；AI非完成活動的必要條件。", "record": "必要對話與提示歷程" },
+      { "step": 5, "content": "完成與下載區", "action": "完成、返回或下載", "response": "確認保存後完成；可回看。學生可下載本次作答。", "record": "完成時間" }
+    ],
+    "layout": { "text": "桌面左右分區；窄螢幕依①至④上下排列，底部保留完成按鈕。", "src": "08:三.版面補充" },
+    "operation": { "text": "①切換素材保留作答。②填完整才可問AI。③可收合或略過AI。④修訂選項、解釋與理由，再完成下載。", "src": "08:三.操作補充" },
+    "sketch": "SKETCH-08-1",
+    "sketch_caption": { "text": "示範初稿儲存後的AI追問畫面；學生初稿含待修正解釋。", "src": "08:三.畫面草圖" }
+  },
+  "ai": {
+    "id": "A01", "topic": "雙狹縫主題", "steps": "活動ACT01步驟4、5", "mode": "教材內直接對話", "src": "08:四",
+    "note": { "text": "本示例採教材內對話；規則沿用A01，功能與資料流程列為新增需求。", "src": "08:四.說明" },
+    "trigger": { "text": "Q4答完成後，由學生點選「請AI追問」；可略過。", "src": "08:四.啟動條件" },
+    "inputs": { "text": "Q4原題、學生作答、操作紀錄、教材內容、", "src": "08:四.帶入資料" },
+    "reply": { "text": "每次1個主問題，最多3句，顯示在AI區；學生自行修訂Q4。", "src": "08:四.回覆與修訂" },
+    "stop": { "text": "連續兩層提示仍卡同一錯誤、無證據或來源衝突時轉教師。", "src": "08:四.停止與備援" },
+    "checks": [
+      { "input": "暗紋是光沒到D。", "good": "先看模型：兩個狹縫發出的波，都能到達D點嗎？", "bad": "直接給出D點的反相與相消結論。", "src": "08:四.AI回應檢查例#1" },
+      { "input": "直接給我完整答案。", "good": "先從你已有的觀察開始：實拍中哪項亮暗特徵需要解釋？", "bad": "可直接繳交的完整Q4答案。", "src": "08:四.AI回應檢查例#2" }
+    ]
+  },
+  "delivery": {
+    "items": { "text": "可執行教材、素材與原始檔、資料匯出、操作說明", "src": "08:五.交付項目" },
+    "record_fields": { "text": "學生代碼、活動／題號、Q4初稿及修訂、必要操作、AI對話與提示歷程、接手標記、時間與教材版本；完整欄位依A01第10章。", "src": "08:五.學習紀錄" },
+    "record_field_list": ["student_code", "activity_id", "question_id", "draft", "revision", "revision_reason", "operations", "ai_dialogue", "hint_history", "teacher_handoff", "timestamp", "material_version"],
+    "export": { "text": "學生下載本次紀錄；教師收檔後以表格查看。提供CSV與JSON；同一瀏覽器重新整理可續作，共用設備完成後可清除。", "src": "08:五.查看與匯出" },
+    "custody": { "text": "由授課教師確認保管人、保存期限與刪除方式。", "src": "08:五.保管與期限" },
+    "acceptance_note": { "text": "下列為預期結果；工程師完成後，與教師逐項實測再勾選。", "src": "08:五.說明" },
+    "acceptance": [
+      { "no": 1, "case": "正常操作", "expect": "實拍可放大；模型可播放、暫停、重置及選B／D；切換素材不清除作答。" },
+      { "no": 2, "case": "Q4未填完整", "expect": "AI按鈕停用，提示「請先完成選項與解釋」；原稿仍可編輯與保存。" },
+      { "no": 3, "case": "索取答案／提示後仍卡住", "expect": "一次一個主問題且不代答；連續兩層仍卡同一錯誤時轉教師，保留原稿及提示歷程。" },
+      { "no": 4, "case": "斷網／逾時", "expect": "正文與模型仍可用；AI失敗提供重試／略過，已填回答保留，仍能完成活動。" },
+      { "no": 5, "case": "重新開啟／下載資料", "expect": "重新整理保留本次作答；下載含初稿與修訂，欄位可依活動ACT01及Q4對回。" }
+    ],
+    "acceptance_src": "08:五.驗收情境",
+    "engineer_fill": { "tech": "請回填AI服務、部署方式、本機暫存與匯出做法。", "pending": "確認可用AI服務、來源版本及共用設備清除流程。", "src": "08:五.工程師回填", "role": "teacher" }
+  },
+  "format_refs": [
+    { "title": "SERC地科動畫腳本", "url": "https://cdn.serc.carleton.edu/files/NAGTWorkshops/video/isostasy_storyboard_draft_b.pdf" },
+    { "title": "Monash教材案例", "url": "https://www.monash.edu/learning-teaching/teachhq/be-inspired/teaching-practice-examples/productville-pharmaceutical-science-case-studies" },
+    { "title": "數位教學指引3.0示例", "url": "https://school.tc.edu.tw/open-message/064607/get-file/66d572f5b15de80d5c01b874" }
+  ],
+  "format_refs_src": "08:頁尾"
+}

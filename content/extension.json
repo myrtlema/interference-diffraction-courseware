@@ -1,0 +1,31 @@
+{
+  "_說明": "04 延伸學習資源：三階段進程與延伸資源。",
+  "header": { "text": "高一定性理解 → 高中量化 → 大一波動光學。", "src": "04:頁首" },
+  "basic": {
+    "subject": "自然科學／物理", "unit": "干涉與繞射", "grade": "高一", "periods": "3節，每節50分鐘",
+    "core": "以波的疊加解釋干涉與繞射，並用光學觀察支持波動模型。", "src": "04:一"
+  },
+  "stages_cols": ["目前單元", "第一進階年段", "第二進階年段"],
+  "stages": [
+    { "aspect": "年級／階段", "values": ["高一", "高中進階物理", "大一普通物理"] },
+    { "aspect": "學習主題", "values": ["波疊加、水波干涉、雙狹縫與繞射。", "雙狹縫、單狹縫、光柵與薄膜量化。", "相量、解析度、干涉量測與影像分析。"] },
+    { "aspect": "理解／能力", "values": ["解釋亮暗分布；區分觀察與模型，以證據修訂解釋。", "由路程差求條紋位置；估算波長、縫寬與膜厚。", "比較強度與可見度；估算解析度，以條紋量測位移。"] },
+    { "aspect": "內容範圍", "values": ["定性比較干涉、繞射與薄膜；不推導公式。", "先學條紋位置與近似；再學薄膜反射相位，暫不求完整強度分布。", "相量、多縫、牛頓環與量測；不做微積分推導或完整成像模型。"] },
+    { "aspect": "表徵與工具", "values": ["波形圖、實拍與模擬；先預測、再觀察解釋。", "幾何圖、三角函數、小角度近似與直尺。", "相量圖、強度曲線、試算表擬合與殘差。"] },
+    { "aspect": "必要先備", "values": ["波長、振幅、直進、反射與折射。", "疊加、相位、三角比、比例與單位換算。", "高中干涉繞射公式、向量、三角函數與基礎誤差概念。"] }
+  ],
+  "stages_src": "04:二",
+  "resources_note": { "text": "各階段選列3項；點選來源可開啟原教材或網頁。", "src": "04:三" },
+  "resources": [
+    { "stage": "第一進階年段　高中量化", "items": [
+      { "no": 1, "name": "原延伸教材 第1至4章", "summary": "建立條紋位置、光柵與薄膜的量化模型。", "source": "高三選修物理教材", "url": null, "use": "閱讀／練習", "prereq": "三角比、疊加概念" },
+      { "no": 2, "name": "薄膜干涉", "summary": "以泡膜、油膜連結光程差與反射相位。", "source": "陽明交大光電系", "url": "https://dop.nycu.edu.tw/ch/page.html?tID=260", "use": "補充閱讀", "prereq": "折射、相位概念" },
+      { "no": 3, "name": "極光巧克力 炫目登場", "summary": "由微細紋理與光碟虹彩，認識光柵應用。", "source": "臺灣網路科教館 江淑芳、陳坤龍", "url": "https://www.ntsec.edu.tw/liveSupply/detail.aspx?a=6829&cat=6843&lid=19944&p=1&print=1", "use": "閱讀／觀察", "prereq": "繞射、光柵概念" }
+    ], "src": "04:三.第一進階" },
+    { "stage": "第二進階年段　大一波動光學", "items": [
+      { "no": 1, "name": "University Physics Vol. 3", "summary": "選讀第3章與第4章4.1至4.5節，補強強度與解析度。", "source": "OpenStax", "url": "https://openstax.org/books/university-physics-volume-3/pages/3-introduction", "url2": "https://openstax.org/books/university-physics-volume-3/pages/4-introduction", "use": "自主選讀", "prereq": "三角函數及英文閱讀" },
+      { "no": 2, "name": "偵測重力波的關鍵技術", "summary": "認識精密反射鏡鍍膜如何提升重力波探測器的靈敏度。", "source": "國立自然科學博物館", "url": "https://web3.nmns.edu.tw/Exhibits/112/the-gravity-realm/unit-4.html", "use": "應用閱讀", "prereq": "薄膜、干涉儀概念" }
+    ], "src": "04:三.第二進階" }
+  ],
+  "footer": { "text": "高一先用現象圖；高中量化及大一內容依學生先備選讀。", "src": "04:頁尾" }
+}
