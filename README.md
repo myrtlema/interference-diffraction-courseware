@@ -2,6 +2,13 @@
 
 高一物理「干涉與繞射」3 節課的線上教材，由 `../02_已填寫參考範例/` 的 10 份表格（01–08、10）整合而成。內容型表格（正文、學習單、延伸資源、核心題、學習困難）直接放上網頁；串接型表格（教案、雙向細目表、素材清單、需求腳本、數位整合規劃）決定網頁的骨架、順序、揭示規則、AI 追問與學習紀錄。
 
+## 線上版
+
+- 網址：<https://myrtlema.github.io/interference-diffraction-courseware/>
+- 原始碼：<https://github.com/myrtlema/interference-diffraction-courseware>（公開）
+- 線上版的作答紀錄一樣存在使用者自己的瀏覽器裡，不會上傳到 GitHub。
+- 更新方式：修改後 `git add -A && git commit -m "說明" && git push`，GitHub Pages 約 1 分鐘後自動更新。
+
 ## 怎麼開
 
 在 Finder 雙擊 `index.html`，或執行：

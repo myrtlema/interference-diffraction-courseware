@@ -7,6 +7,9 @@
 
 ## 網站
 
+- 線上版（GitHub Pages）：https://myrtlema.github.io/interference-diffraction-courseware/
+- 公開 repo：https://github.com/myrtlema/interference-diffraction-courseware（main 分支即發布來源；本資料夾就是該 repo 的本機副本）
+
 - 雙擊 `index.html` 就能開，不需要伺服器或網路（外部延伸資源連結除外）。
 - 頁面：index、lesson1–3、assessment、extension、teacher（只在教師模式出現）、record。
 - 教師模式 PIN：`0000`，在 `js/config.js` 修改。
